@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+pypdf2
+python-docx
+fpdf2
+google-generativeai
